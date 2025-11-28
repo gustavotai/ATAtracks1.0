@@ -1,0 +1,7 @@
+{
+  "name": "ATAtracks",
+  "description": "App profissional de multitracks para smartphones, tablets e outros.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
